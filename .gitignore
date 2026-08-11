@@ -1,0 +1,27 @@
+# Build output
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Temporary account data
+data/*.tmp
+data/*.bak

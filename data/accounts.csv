@@ -1,0 +1,3 @@
+type,account_number,owner,balance_cents,parameter_1,parameter_2
+SAVINGS,"20250001","张三",125000,250,
+CHECKING,"20250002","李四",80000,50000,500
